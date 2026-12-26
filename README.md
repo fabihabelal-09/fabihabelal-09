@@ -12,14 +12,14 @@
 
 </div>
 
-## 👋 About Me
+## About Me
 
 I study **Computer Science & Engineering** at **East Delta University**. I like breaking complex problems into efficient code, documenting systems clearly and keeping my work organised with version control.
 
-- 🌱 **Exploring:** Data Structures, Object-Oriented Programming and problem solving
-- 🤝 **Open to:** Beginner-friendly open source, hackathons and study groups
+- **Exploring:** Data Structures, Object-Oriented Programming and problem solving
+- **Open to:** Beginner-friendly open source, hackathons and study groups
 
-## 🛠️ Toolbox
+## Toolbox
 
 <div align="center">
 
@@ -33,15 +33,15 @@ I study **Computer Science & Engineering** at **East Delta University**. I like 
 | **Workflow** | Git, GitHub, command line |
 | **Writing** | `README.md`, `ARCHITECTURE.md`, academic research |
 
-## ✨ Highlights
+## Highlights
 
 | When | What I did |
 | :--- | :--- |
-| **Dec 2026** | 💻 **C Programming Labs:** completed hands-on evaluations on syntax, control flow and nested-loop console logic |
-| **Nov 2026** | 🚀 **Software Hackathon:** collaborated with a team and contributed to the project's `ARCHITECTURE.md` |
-| **Nov 2026** | 📄 **Research Paper:** examined migration challenges in Egypt using UNHCR and World Bank data |
+| **Dec 2026** | **C Programming Labs:** completed hands-on evaluations on syntax, control flow and nested-loop console logic |
+| **Nov 2026** | **Software Hackathon:** collaborated with a team and contributed to the project's `ARCHITECTURE.md` |
+| **Nov 2026** | **Research Paper:** examined migration challenges in Egypt using UNHCR and World Bank data |
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [x] Master version control workflows with Git & GitHub
 - [x] Build foundational programs in C and Python
@@ -52,7 +52,7 @@ I study **Computer Science & Engineering** at **East Delta University**. I like 
 
 <div align="center">
 
-**📌 My coursework, practice problems and mini-projects are pinned below.**
+**My coursework, practice problems and mini-projects are pinned below.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:4f8a8b&height=100&section=footer" width="100%" alt="" />
 
