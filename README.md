@@ -45,13 +45,6 @@ I am a **Computer Science and Engineering (CSE)** undergraduate at **East Delta 
 
 ---
 
-### Contribution Activity
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fabihabelal-09&theme=github-compact&hide_border=true" alt="Fabiha Belal's GitHub Activity Graph" width="100%" />
-</div>
-
----
-
 ### Featured Repositories
 > *Check out my pinned repositories below to see my latest coursework, problem-solving practice, and mini-projects.*
 
