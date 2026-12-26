@@ -1,57 +1,59 @@
 <div align="center">
-  <h1>Fabiha Belal</h1>
-  <p><strong>Computer Science & Engineering Student | Aspiring Software & Computer Engineer</strong></p>
-  <p><em>Building strong foundations in core CS, algorithms, and clean code.</em></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:4f8a8b&height=180&section=header&text=Fabiha%20Belal&fontSize=46&fontColor=ffffff&fontAlignY=36" width="100%" alt="Fabiha Belal" />
+
+### CSE Undergraduate · Aspiring Software & Computer Engineer
+
+*Building strong foundations in core CS, algorithms and clean code.*
+
+<!-- Replace YOUR-USERNAME and YOUR-EMAIL below -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1e3a5f?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-USERNAME)
+[![Email](https://img.shields.io/badge/Email-4f8a8b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+
 </div>
 
----
+## 👋 About Me
 
-### Profile Overview
-I am a **Computer Science and Engineering (CSE)** undergraduate at **East Delta University**, focused on mastering the core principles of computing, problem-solving, and software development. I enjoy breaking down complex problems into efficient code, documenting systems clearly, and managing my work cleanly with version control.
+I study **Computer Science & Engineering** at **East Delta University**. I like breaking complex problems into efficient code, documenting systems clearly and keeping my work organised with version control.
 
-- **Education:** B.Sc. in Computer Science & Engineering — East Delta University
-- **Core Focus:** Programming Fundamentals, Algorithmic Thinking & Version Control
-- **Documentation & Research:** Technical architecture (`ARCHITECTURE.md`) and data-backed academic research
-- **Currently Exploring:** Data Structures, Object-Oriented Programming & Problem Solving
-- **Open to:** Collaborating on beginner-friendly open-source projects, hackathons, and study groups
+- 🌱 **Exploring:** Data Structures, Object-Oriented Programming and problem solving
+- 🤝 **Open to:** Beginner-friendly open source, hackathons and study groups
 
----
+## 🛠️ Toolbox
 
-### Tech Stack & Tools
+<div align="center">
 
-| Category | Technologies |
+<img src="https://skillicons.dev/icons?i=c,python,git,github,md" alt="C, Python, Git, GitHub, Markdown" />
+
+</div>
+
+| Area | Focus |
 | :--- | :--- |
-| **Languages** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **Version Control** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
-| **CS Fundamentals** | Structured Programming, Algorithmic Logic (Nested Loops & Patterns), Debugging, CLI Workflows |
-| **Documentation** | Technical Writing (`README.md`, `ARCHITECTURE.md`), Academic Research & Synthesis |
+| **CS Fundamentals** | Structured programming, algorithmic logic, debugging |
+| **Workflow** | Git, GitHub, command line |
+| **Writing** | `README.md`, `ARCHITECTURE.md`, academic research |
 
----
+## ✨ Highlights
 
-### Highlights & Experience
-- **Software Hackathon Participant (Nov 2026):** Collaborated in a fast-paced hackathon environment and contributed to project system architecture documentation (`ARCHITECTURE.md`).
-- **C Programming Milestone (Dec 2026):** Completed hands-on C programming lab evaluations focusing on core syntax, control flow, and nested-loop console logic.
-- **Academic Research (Nov 2026):** Authored a research paper examining migration challenges in Egypt by synthesizing institutional data from **UNHCR** and **World Bank** reports.
+| When | What I did |
+| :--- | :--- |
+| **Dec 2026** | 💻 **C Programming Labs:** completed hands-on evaluations on syntax, control flow and nested-loop console logic |
+| **Nov 2026** | 🚀 **Software Hackathon:** collaborated with a team and contributed to the project's `ARCHITECTURE.md` |
+| **Nov 2026** | 📄 **Research Paper:** examined migration challenges in Egypt using UNHCR and World Bank data |
 
----
+## 🗺️ Roadmap
 
-### Engineering Roadmap
-- [x] Master version control workflows with **Git & GitHub**
-- [x] Build foundational programs in **C** and **Python**
-- [x] Participate in a software hackathon & document project architecture
-- [ ] Deepen understanding of **Data Structures & Algorithms (DSA)**
-- [ ] Solve 100+ algorithmic problems on competitive programming platforms
+- [x] Master version control workflows with Git & GitHub
+- [x] Build foundational programs in C and Python
+- [x] Join a software hackathon and document project architecture
+- [ ] Deepen my understanding of Data Structures & Algorithms
+- [ ] Solve 100+ competitive programming problems
 - [ ] Build and deploy full-scale academic and personal projects
 
----
+<div align="center">
 
-### Featured Repositories
-> *Check out my pinned repositories below to see my latest coursework, problem-solving practice, and mini-projects.*
+**📌 My coursework, practice problems and mini-projects are pinned below.**
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:4f8a8b&height=100&section=footer" width="100%" alt="" />
 
-### Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](#)
-
-*Replace the `#` links above with your actual LinkedIn profile URL and email address.*
+</div>
